@@ -1,0 +1,6 @@
+{
+  "name": "LinkLocker",
+  "description": "스마트 Hub 기반 교내 분실물 자동 매칭 및 비대면 수령 시스템 - Campus Lost & Found Safe Terminal Locker System",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
